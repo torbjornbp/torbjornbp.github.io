@@ -3,7 +3,8 @@
 {{- if or (not $data) (not $img) -}}{{ errorf "no2chart: data or fallback not found in %s" .Page.File.Path }}{{- end -}}
 <figure class="no2chart" data-src="{{ $data.RelPermalink }}"
   {{- with .Get "labels" }} data-labels="{{ . }}"{{ end }}
-  {{- with .Get "off" }} data-off="{{ . }}"{{ end }}>
+  {{- with .Get "off" }} data-off="{{ . }}"{{ end }}
+  {{- with .Get "ceiling" }} data-ceiling="{{ . }}"{{ end }}>
   <img src="{{ $img.RelPermalink }}" alt="{{ .Get "alt" }}">
   {{- with .Get "notes" }}
   <ol class="no2chart-notes" style="font-size:var(--font-size-small);margin:0.5em 0 0;padding-left:2em">

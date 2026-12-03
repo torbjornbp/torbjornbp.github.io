@@ -53,6 +53,7 @@
       var p = range.split("-");
       return { from: date(seconds(p[0])), to: date(seconds(p[1])) };
     });
+    var ceiling = +figure.dataset.ceiling || 0;
     var zoomed = false;
     // Numbered notes come from the list in the markup, which also shows without JavaScript.
     var notes = Array.prototype.map.call(figure.querySelectorAll("ol.no2chart-notes li"), function (li, i) {
@@ -105,6 +106,17 @@
         Plot.lineY(data, { x: "t", y: "value", stroke: BLUE, strokeWidth: 1.5 }),
         Plot.lineY(data, { x: "t", y: "average", stroke: ORANGE, strokeWidth: 2.5 })
       ];
+      // A ceiling (such as the OSHA limit) is drawn dotted, and only when it is on the axis.
+      if (ceiling && ceiling < top) {
+        marks.push(
+          Plot.ruleY([ceiling], { stroke: INK, strokeWidth: 1.5, strokeDasharray: "1.5,3" }),
+          Plot.text([ceiling], {
+            y: function (d) { return d; }, frameAnchor: "right", dy: -7, fill: INK,
+            stroke: "white", strokeWidth: 3,
+            text: function (d) { return d + " ppm: US ceiling (OSHA)"; }
+          })
+        );
+      }
       if (spike) {
         // Above the top of the zoomed axis, pin the marker to the edge and say so.
         var height = function (d) { return Math.min(d.value, top - 0.06); };

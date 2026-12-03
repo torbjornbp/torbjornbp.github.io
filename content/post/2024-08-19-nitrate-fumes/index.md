@@ -268,7 +268,7 @@ In our measurements, work on decomposing nitrate with fume extraction stayed wit
 ### Ambient nitrogen dioxide levels in A1 nitrate cell (with malfunctioning ventilation)
 Graph 5 shows values in the A1 cell during the day when the ventilation system malfunctioned.
 
-{{< no2chart data="graph5.csv" fallback="graph5.png" caption="Graph 5" alt="A graph showing NO₂ in the A1 cell with malfunctioning ventilation" off="08:30-10:10,11:00-14:03" labels="left" notes="08:27:50 Opened a can without ventilation holes|10:10:00 Ventilation running again|14:02:40 Ventilation running again" >}}
+{{< no2chart data="graph5.csv" fallback="graph5.png" caption="Graph 5" alt="A graph showing NO₂ in the A1 cell with malfunctioning ventilation" off="08:30-10:10,11:00-14:03" ceiling="5" labels="left" notes="08:27:50 Opened a can without ventilation holes|10:10:00 Ventilation running again|14:02:40 Ventilation running again" >}}
 
 On the day of this measurement, the ventilation system stopped working repeatedly.
 It first stopped recycling air around 08:30, before starting again at 10:10.
