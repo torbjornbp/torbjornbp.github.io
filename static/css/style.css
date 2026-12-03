@@ -410,7 +410,8 @@ details summary {
 details > *:not(summary) {
   padding: 0.5em;
 }
-details ol {
+details ol,
+details ul {
   padding-left: 2em;
   margin-right: 0.5em;
 }

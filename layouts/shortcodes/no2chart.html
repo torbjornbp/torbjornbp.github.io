@@ -1,0 +1,24 @@
+{{- $data := .Page.Resources.GetMatch (.Get "data") -}}
+{{- $img := .Page.Resources.GetMatch (.Get "fallback") -}}
+{{- if or (not $data) (not $img) -}}{{ errorf "no2chart: data or fallback not found in %s" .Page.File.Path }}{{- end -}}
+<figure class="no2chart" data-src="{{ $data.RelPermalink }}"
+  {{- with .Get "labels" }} data-labels="{{ . }}"{{ end }}
+  {{- with .Get "off" }} data-off="{{ . }}"{{ end }}>
+  <img src="{{ $img.RelPermalink }}" alt="{{ .Get "alt" }}">
+  {{- with .Get "notes" }}
+  <ol class="no2chart-notes" style="font-size:var(--font-size-small);margin:0.5em 0 0;padding-left:2em">
+    {{- range split . "|" }}
+    {{- $words := split (trim . " ") " " }}
+    {{- $time := index $words 0 }}
+    <li data-time="{{ $time }}">{{ substr $time 0 5 }}: {{ delimit (after 1 $words) " " }}</li>
+    {{- end }}
+  </ol>
+  {{- end }}
+  <figcaption class="imgCaption">{{ .Get "caption" }} (<a href="{{ $data.RelPermalink }}" download>data as CSV</a>)</figcaption>
+</figure>
+{{- if not (.Page.Store.Get "no2chart") -}}
+{{- .Page.Store.Set "no2chart" true }}
+<script defer src="{{ "js/vendor/d3-7.9.0.min.js" | relURL }}"></script>
+<script defer src="{{ "js/vendor/plot-0.6.17.umd.min.js" | relURL }}"></script>
+<script defer src="{{ "js/no2chart.js" | relURL }}"></script>
+{{- end -}}
