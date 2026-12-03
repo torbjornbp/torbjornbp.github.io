@@ -202,6 +202,10 @@ The Norwegian NO₂ exposure limits[^7] are again following the EU SCOEL limits[
 - 8-hour TWA: 0.5 ppm (0.96 mg/m^3^) 
 - 15-minute STEL: 1 ppm (1.91 mg/m^3^)
 
+Both are averages, so short peaks above them are allowed as long as the average stays below.
+Neither the Norwegian nor the EU rules have a ceiling value for NO₂, a level that must not be exceeded even for a moment.
+The US does: the OSHA limit for NO₂ is a ceiling of 5 ppm.[^niosh]
+
 The graphs below are redrawn from the data in the report.
 The blue line shows the NO₂ readings, and the orange line the average of the previous 15 minutes.
 The dashed lines show the current 8-hour limit of 0.5 ppm and the 15-minute limit of 1 ppm.
@@ -276,12 +280,18 @@ The mean over the 6.7 hours logged was 0.51 ppm, slightly above the 8-hour limit
 The level was still rising when the ventilation came back, but we cannot say how high it would have gone.
 Luckily, it cleared quickly once the ventilation came back: from about 1 ppm to normal in roughly 40 minutes.
 
+At 08:27, right after I entered the cell and before I put the sensor down on a shelf, I opened a can containing some badly deteriorated nitrate.
+This resulted in a spike of 6.3 ppm(!) between 8:27 and 8:28.
+This is by far the highest reading in all our measurements, and unlike the 3.1 ppm in graph 3, it was not "provoked".
+I just opened a film can as you often do when inspecting films.
+6.3 ppm is more than six times the 15-minute limit value, and above the US ceiling of 5 ppm.
+It was too brief to break the 15-minute limit on its own, but a handful of cans like this within 15 minutes could.
+The can had no ventilation holes, so the gas had been building up in there.
+
+[^niosh]: See the NIOSH [Pocket Guide to Chemical Hazards: Nitrogen dioxide](https://www.cdc.gov/niosh/npg/npgd0454.html) ([archived copy](https://web.archive.org/web/20261120015802/https://www.cdc.gov/niosh/npg/npgd0454.html)).
+
 The report removed some values from graph 5 to make it scale better, so the data has a short gap.
 The 6.3 ppm peak in that gap is plotted as a single point, based on the value and time given in the report.
-At 08:27 right after I entered the cell and before I put the sensor down on a shelf, I opened a can containing some badly deteriorated nitrate. 
-This resulted in a spike of 6.3 ppm(!) between 8:27 and 8:28.
-Too brief to break the 15-minute limit on its own, but far higher than anything else we measured.
-The can had no ventilation holes, so the gas had been building up in there.
 
 ![A photo showing a sticky and brittle decomposing nitrate reel](culprit.jpg "A decomposed reel producing high concentrations of NO₂")
 
@@ -290,10 +300,9 @@ The FIAF Technical Commission's *Film Preservation* (2004) is quite clear on why
 > Both for reasons of conservation and for fundamental reasons of the health and safety of personnel, all these gases have to be removed – as quickly as possible – and replaced with clean air.
 > H. Schou states that, in warehouses of inflammable materials, the air must be completely renovated a minimum of four times a day.
 
-It also warns that the gases from decomposition "can be toxic and, if they accumulate in enclosed premises, could reach the point of being explosive".[^fiaf-287]
+It also warns that the gases from decomposition "can be toxic and, if they accumulate in enclosed premises, could reach the point of being explosive".[^fiaf]
 
-[^fiaf]: FIAF Technical Commission, [*Film Preservation*](https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf) (FIAF, 2004), pages 232–233 ([archived copy](https://web.archive.org/web/20261001002754/https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf)).
-[^fiaf-287]: FIAF Technical Commission, *Film Preservation*, page 287.
+[^fiaf]: FIAF Technical Commission, [*Film Preservation*](https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf) (FIAF, 2004), pages 232–233 and 287 ([archived copy](https://web.archive.org/web/20261001002754/https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf)).
 
 ### Summary of the NO₂ measurements
 
@@ -314,7 +323,7 @@ These match averages over a few minutes rather than 15, so I have recalculated t
 - **Ventilated cans seem like a good idea.** Moving nitrate to ventilated cans, or punching holes in emptied ones, is worth considering.
 - **Monitoring is useful.** Without the Dräger, we would never have known about the build-up or the peaks.
 - **Fume extraction worked well in our measurements.** During work at the inspection tables the 15-minute averages stayed below 0.1 ppm.
-- **Opening cans can give brief, high peaks.** Be careful with cans of unknown condition. We expect cans where gas has built up to be worse than vented ones, but we did not set out to compare them.
+- **Opening cans can give brief, very high peaks.** Opening a single can without ventilation holes gave 6.3 ppm, our highest reading by far. Be careful with cans of unknown condition. We expect cans where gas has built up to be worse than vented ones, but we did not set out to compare them.
 - **The limits do not protect everyone.** People with asthma may react at levels around the 8-hour limit.
 - **Acetic acid levels in the room were far below the limits.**
 
