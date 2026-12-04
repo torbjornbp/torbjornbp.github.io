@@ -104,15 +104,6 @@ Needless to say, my exposure was most likely quite high.
 
 As cellulose nitrate decomposes, it produces nitric oxide (NO) and nitrogen dioxide (NO₂), which again produce nitric acid. 
 These are acrid chemicals that can cause skin, eye and respiratory irritations.
-Staying within the exposure limits doesn't mean nobody is affected.
-Arbeidstilsynet's basis document[^7] reports reduced lung function in people with asthma at 0.3–0.5 ppm, which is at or below the 8-hour limit.
-We saw levels like that when the ventilation failed, and in the short peaks when opening cans.
-If you have asthma or another lung condition, I'd be extra careful around decaying nitrate...
-
-Library and Archives Canada reported something similar.
-NO₂ in their nitrate sheet film storage was measured at under 0.05 ppm before a long segregation project, yet alarmingly several employees who worked on it for extended periods developed chronic sensitivity to nitrate.[^lac]
-
-[^lac]: Greg Hill, ["New Nitrate Film Storage for Library and Archives, Canada"](https://resources.culturalheritage.org/pmgtopics/2003-volume-ten/10_08_Hill.pdf), *Topics in Photographic Preservation* 10 (2003): 83 ([archived copy](https://web.archive.org/web/20250426141149/https://resources.culturalheritage.org/pmgtopics/2003-volume-ten/10_08_Hill.pdf)).
 
 The US National Park Service's [Conserve-o-gram](https://www.npshistory.com/publications/curation/conserve-o-grams/02-20.pdf) ([archived](https://web.archive.org/web/20260216232314/https://www.npshistory.com/publications/curation/conserve-o-grams/02-20.pdf))[^4] for "Handling And Shipping Cellulose Nitrate Film" gives a good overview of the dangers of handling nitrate film.
 
@@ -143,6 +134,11 @@ SINTEF Norlab made the measurements on 20–21 May and 7–9 June 2021.
 NO₂ was logged with a Dräger X-am 5000 with an electrochemical sensor (range 0–50 ppm).
 Acetic acid was sampled twice for 60 minutes with an AirChek Essential pump (100–200 ml/min) and ATD tubes with Carbograph 1, and analysed by <acronym title="Automated Thermal Desorption Gas Chromatography Mass Spectrometry">ATD-GC/MS</acronym> (detection limit 10 µg/m^3^, uncertainty 10–15 %).
 
+There are usually two exposure limits.
+The 8-hour limit (<acronym title="time-weighted average">TWA</acronym>) applies to the average concentration over a working day.
+The short-term limit (<acronym title="short-term exposure limit">STEL</acronym>) applies to the average over 15 minutes.
+A momentary reading above either figure does not by itself mean that the limit was broken.
+
 ## Acetic acid
 The measurements of acetic acid (C₂H₄O₂) were done in our vinegar syndrome isolation cell, which truly stinks of vinegar.
 
@@ -156,11 +152,6 @@ Committee on Occupational Exposure
 Limits for acetic acid. SCOEL/SUM/98
 June 2012](https://echa.europa.eu/documents/10162/35144386/078_acetic_acid_oel_en.pdf/eab976a5-1458-b48c-1a01-63d5c27792b3?t=1691407239227) ([archived copy](https://web.archive.org/web/20231220095647/https://www.echa.europa.eu/documents/10162/35144386/078_acetic_acid_oel_en.pdf/eab976a5-1458-b48c-1a01-63d5c27792b3?t=1691407239227))
 
-There are usually two exposure limits. 
-The 8-hour limit (<acronym title="time-weighted average">TWA</acronym>) applies to the average concentration over a working day. 
-The short-term limit (<acronym title="short-term exposure limit">STEL</acronym>) applies to the average over 15 minutes. 
-A momentary reading above either figure does not by itself mean that the limit was broken.
-
 For acetic acid, these are the relevant limits:
 
 - 8-hour TWA: 10 ppm (25 mg/m^3^)
@@ -170,8 +161,6 @@ The acetic acid measurements in the vinegar syndrome isolation cell showed conce
 This is far below the limits.
 These were room measurements, though, so they don't show what you breathe close to an opened can.
 Of course, you should take the usual precautions if you feel any ill-effects regardless!
-Low readings are no guarantee.
-My former colleague and the staff at Library and Archives Canada reacted to nitrate, not vinegar syndrome, but both cases show that people can be affected at levels well below the limits.
 The US National Park Service also warns that the acidic gases from acetate film "may pose health hazards for some individuals".[^nps-acetate]
 
 [^nps-acetate]: National Park Service, [*Museum Handbook, Part I*, Appendix M: Management of Cellulose Nitrate and Cellulose Ester Film](https://www.nps.gov/subjects/museums/upload/MHI_AppM_CelluloseNitrate.pdf), page M:23 ([archived copy](https://web.archive.org/web/20261130041843/https://www.nps.gov/subjects/museums/upload/MHI_AppM_CelluloseNitrate.pdf)).
@@ -315,6 +304,34 @@ These match averages over a few minutes rather than 15, so I have recalculated t
 | 4 | Inspection table work (peak is a test) | 0.9 | below 0.01 | 0.05 |
 | 5 | A1 cell, ventilation failing | 6.3 | 0.51 | 0.99 |
 
+### Health effects around the NO₂ exposure limits
+
+Staying within the exposure limits doesn't mean nobody is affected.
+Arbeidstilsynet's basis document[^7] reports reduced lung function in people with asthma at 0.3–0.5 ppm, which is at or below the 8-hour limit.
+We saw levels like that when the ventilation failed, and in the short peaks when opening cans.
+If you have asthma or another lung condition, I'd be extra careful around decaying nitrate...
+
+My former colleague had become sensitive to the smell of nitrate film after years of inspections and repairs. Something similar apparently happened at Library and Archives Canada. Several employees developed chronic sensitivity to nitrate after working for extended periods on a project to segregate nitrate sheet film from the rest of their collection.[^lac]
+The NO₂ reading of under 0.05 ppm in their storage area was taken before the project began, so it tells us little about what staff breathed while handling the film.
+
+[^lac]: Greg Hill, ["New Nitrate Film Storage for Library and Archives, Canada"](https://resources.culturalheritage.org/pmgtopics/2003-volume-ten/10_08_Hill.pdf), *Topics in Photographic Preservation* 10 (2003): 83 ([archived copy](https://web.archive.org/web/20250426141149/https://resources.culturalheritage.org/pmgtopics/2003-volume-ten/10_08_Hill.pdf)).
+
+## Limitations
+These measurements come from one collection and a few days of work.
+We logged NO₂ only, not NO or nitric acid.
+The report does not give temperature, humidity, ventilation rate, sensor calibration or the NO₂ detection limit.
+
+## Possible further measurements
+I won't be doing more measurements myself, but if someone wants to build on this, here are some ideas:
+
+- compare vented and sealed cans with similar decay, in the same place and at the same sensor distance
+- measure NO₂ by decay stage
+- compare floor, chest and head height
+- compare extraction on and off at set distances
+- measure NO and nitric acid alongside NO₂
+- measure acetic acid in the breathing zone while cans are opened
+- record temperature, humidity, ventilation rate and room volume, so that emissions can be estimated
+
 ## Key takeaways
 - **Ventilation is crucial.** When it failed in the A1 cell, the 15-minute average rose to 0.99 ppm, just under the short-term limit of 1 ppm.
 - **Ventilated cans seem like a good idea.** Moving nitrate to ventilated cans, or punching holes in emptied ones, is worth considering.
@@ -356,22 +373,6 @@ Here are some potential approaches for future mass inspections:
 With working ventilation, our measurements stayed within both limits.
 It's the sudden peaks from opened cans, and the build-up when ventilation fails, that worry me.
 Use caution when opening cans of unknown condition!
-
-## Limitations
-These measurements come from one collection and a few days of work.
-We logged NO₂ only, not NO or nitric acid.
-The report does not give temperature, humidity, ventilation rate, sensor calibration or the NO₂ detection limit.
-
-## Possible further measurements
-I won't be doing more measurements myself, but if someone wants to build on this, here are some ideas:
-
-- compare vented and sealed cans with similar decay, in the same place and at the same sensor distance
-- measure NO₂ by decay stage
-- compare floor, chest and head height
-- compare extraction on and off at set distances
-- measure NO and nitric acid alongside NO₂
-- measure acetic acid in the breathing zone while cans are opened
-- record temperature, humidity, ventilation rate and room volume, so that emissions can be estimated
 
 These days I'm mostly working with odorless digital files, but if anyone has had any thoughts on this, I'd be excited to hear from you 🙂
 
