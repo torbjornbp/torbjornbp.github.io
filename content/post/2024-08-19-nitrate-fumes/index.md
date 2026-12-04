@@ -73,10 +73,7 @@ So if you're working with organocadmium derivatives and smell something nasty, b
 
 Luckily, nitrate is not exuding dimethylcadmium! 
 However, if you can smell nitrate deterioration, you are also being **exposed** to whatever gases produce that smell... 
-Personally, I find the smell sweet and sickening.
-
-Unfortunately, your nose is not a very good measuring instrument.
-People differ in what they can smell, and after a while you simply get used to it.
+Personally, I find the smell sort of sweet and sickening.
 
 ![A photo of a badly deteriorated reel of nitrate film](smelly.jpg "I can smell this picture")
 
