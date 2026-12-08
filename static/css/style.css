@@ -26,7 +26,7 @@ html {
 }
 
 body {
-  max-width: 800px;
+  max-width: 660px;
   margin: 2rem auto;
   padding: 1em;
   background: var(--bg-color);
@@ -611,42 +611,33 @@ thead, tfoot, tr:nth-child(even) { background: #eee; }
 }
 
 /* The ear: a small point on the edge facing the text, at the reference's
-   line. Two stacked triangles draw it: ::before is the border colour,
-   ::after the background, nudged 1px inward. */
-.sidenote::before,
-.sidenote::after {
+   line. It is a square turned 45° and centred on the note's border, with
+   borders on the two sides that form the point, so it turns dashed and blue
+   with the box on hover. */
+.sidenote::before {
   content: "";
   position: absolute;
-  top: 4px;
-  border: 7px solid transparent;
-  right: 100%;
-  border-right-color: var(--border-color);
-}
-
-.sidenote::after {
-  top: 5px;
-  border-width: 6px;
-  border-right-color: var(--bg-color);
+  top: 6px;
+  left: -5.5px;
+  width: 10px;
+  height: 10px;
+  box-sizing: border-box;
+  background: var(--bg-color);
+  border: 0 solid var(--border-color);
+  border-left-width: 1px;
+  border-bottom-width: 1px;
+  transform: rotate(45deg);
 }
 
 .sidenote.is-active::before {
-  border-right-color: var(--hover-bg);
+  border-style: dashed;
+  border-color: var(--hover-bg);
 }
 
-.sidenote.sidenote-left::before,
-.sidenote.sidenote-left::after {
-  right: auto;
-  left: 100%;
-  border-right-color: transparent;
-  border-left-color: var(--border-color);
-}
-
-.sidenote.sidenote-left::after {
-  border-left-color: var(--bg-color);
-}
-
-.sidenote.sidenote-left.is-active::before {
-  border-left-color: var(--hover-bg);
+.sidenote.sidenote-left::before {
+  left: auto;
+  right: -5.5px;
+  border-width: 1px 1px 0 0;
 }
 
 .sidenote-number {
@@ -690,13 +681,8 @@ thead, tfoot, tr:nth-child(even) { background: #eee; }
   color: var(--hover-text);
 }
 
-@media screen and (min-width: 1401px) {
-  .sidenotes-ready .footnotes-all-sidenoted {
-    display: none;
-  }
-}
-
-@media screen and (max-width: 1400px) {
+/* 1260px: see WIDE in static/js/sidenotes.js */
+@media screen and (max-width: 1260px) {
   .sidenote {
     position: static;
     margin: 10px 0;
@@ -708,8 +694,7 @@ thead, tfoot, tr:nth-child(even) { background: #eee; }
     display: block;
   }
 
-  .sidenote::before,
-  .sidenote::after {
+  .sidenote::before {
     content: none;
   }
 }

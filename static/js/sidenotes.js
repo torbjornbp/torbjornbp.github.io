@@ -1,11 +1,14 @@
 // Sidenotes: turns Markdown footnotes into margin notes on wide screens and
 // tap-to-expand inline notes on narrow ones. Notes stack without overlapping.
 //
-// Without JavaScript nothing changes: footnotes stay at the bottom of the page.
+// The footnote list at the bottom of the page stays as it is, so all notes
+// can still be read in one place. Without JavaScript nothing else changes.
 (function () {
   "use strict";
 
-  var WIDE = window.matchMedia("(min-width: 1401px)");
+  // Keep in step with the max-width: 1260px query in style.css: a 694px page
+  // frame plus a 240px note, its gap and ear on each side, and a scrollbar.
+  var WIDE = window.matchMedia("(min-width: 1261px)");
   var GAP = 12; // between the page frame and a note
   var STACK_GAP = 8; // between two stacked notes
   var SPILL = 32; // how far below its reference a note may be pushed on the right
@@ -27,13 +30,10 @@
 
   function buildFootnoteSidenotes() {
     var refs = main.querySelectorAll("a.footnote-ref");
-    var moved = {};
-    var total = {};
 
     refs.forEach(function (ref) {
       var li = footnoteFor(ref);
       if (!li) return;
-      total[li.id] = true;
       if (li.querySelector(TOO_BIG) || li.textContent.length > MAX_CHARS) return;
 
       var sup = ref.closest("sup") || ref;
@@ -65,7 +65,6 @@
       sup.insertAdjacentElement("afterend", note);
       ref.setAttribute("aria-controls", note.id);
       ref.setAttribute("aria-expanded", "false");
-      moved[li.id] = true;
 
       notes.push({ note: note, anchor: sup });
       linkHover(ref, note);
@@ -77,15 +76,6 @@
         ref.setAttribute("aria-expanded", open ? "true" : "false");
       });
     });
-
-    // Every footnote is in the margin: the list at the bottom is redundant on
-    // wide screens. A partial list keeps all its entries so numbers stay put.
-    var section = main.querySelector(".footnotes");
-    if (section) {
-      var ids = Object.keys(total);
-      var all = ids.length > 0 && ids.every(function (id) { return moved[id]; });
-      section.classList.toggle("footnotes-all-sidenoted", all);
-    }
   }
 
   function linkHover(a, b) {
@@ -155,7 +145,6 @@
   buildFootnoteSidenotes();
   if (!notes.length) return;
 
-  document.documentElement.classList.add("sidenotes-ready");
   layout();
 
   window.addEventListener("resize", schedule);
