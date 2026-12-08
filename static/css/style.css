@@ -603,6 +603,7 @@ thead, tfoot, tr:nth-child(even) { background: #eee; }
   font-style: normal;
   text-align: left;
   hyphens: auto;
+  overflow-wrap: anywhere; /* long URLs and DOIs */
 }
 
 .sidenote.is-active {
@@ -703,6 +704,7 @@ thead, tfoot, tr:nth-child(even) { background: #eee; }
 .footnotes {
   margin-top: 2.5em;
   font-size: var(--font-size-small);
+  overflow-wrap: anywhere; /* long URLs and DOIs */
 }
 
 .footnotes hr {

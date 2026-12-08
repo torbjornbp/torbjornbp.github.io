@@ -57,6 +57,7 @@
         a.remove();
         if (p !== body && p.tagName === "P" && !p.textContent.trim() && !p.children.length) p.remove();
       });
+      shortenBareUrls(body);
       body.querySelectorAll("[id]").forEach(function (el) {
         el.removeAttribute("id");
       });
@@ -75,6 +76,22 @@
         var open = note.classList.toggle("is-open");
         ref.setAttribute("aria-expanded", open ? "true" : "false");
       });
+    });
+  }
+
+  // A link whose text is its own URL wraps over many lines in a 240px note.
+  // Show just the domain; the link and its hover title keep the full address.
+  // The footnote list at the bottom still shows the full URL.
+  function shortenBareUrls(root) {
+    root.querySelectorAll("a[href]").forEach(function (a) {
+      var text = a.textContent.trim();
+      if (!/^https?:\/\//i.test(text)) return;
+      var url;
+      try { url = new URL(text); } catch (e) { return; }
+      var host = url.hostname.replace(/^www\./, "");
+      var rest = url.pathname.length > 1 || url.search || url.hash;
+      a.textContent = host + (rest ? "/…" : "");
+      if (!a.title) a.title = text;
     });
   }
 
