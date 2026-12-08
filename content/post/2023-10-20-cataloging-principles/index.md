@@ -470,12 +470,12 @@ Thus, we could be touching upon a limitation in our new technical framework.
 
     [{{< figure src="nlnmermaid.png" alt="nln data model" >}}](https://mermaid.live/edit#pako:eNp9kcFugzAMhl8F-UwRhaRpct51p92mSJNVvDWqSJBJt3bAuw8ondSt6s3-8_22Y3ewCxWBAeuJnxx-MNbW2_gV-LCiU8PUti74ZAirVeiSGr17pzZinEST7LF9u9Em7y3U97PTRaoXwxRO3Cz1Y-G-S3bI7IgXYskm6PowhCwL_7jQnO9N21_gv_LF9Ins0Mf7v3zga5AfmW4no1OkqQekUBPX6Kpxx531SWIh7qkmC2YMK-SDHXc_jBweY3g5-x2YyEdK4dhUGGm5yVVs0L-G8JtS5WLg58sJ50vOCJgOTmBKIbNSSrUutlLoohQqhTMYqTKl8mJd5GutlZbFkML3XDTP1FYXGyFELsuN0Hr4AV_nvcY)
 
-[^10]: See page 21 of [FIAF Bulletin Online #25, June 2023](https://www.calameo.com/fiaf/read/0009185400e6b798e58f0)
+[^10]: See page 21 of [FIAF Bulletin Online #25, June 2023](https://www.calameo.com/fiaf/read/0009185400e6b798e58f0) ([archived copy](https://web.archive.org/web/20230928022850/https://www.calameo.com/fiaf/read/0009185400e6b798e58f0))
 
-[^11]: Using RDA attributes you could model an item-carrier relationship using the a [rdai:P40080](http://www.rdaregistry.info/Elements/i/#P40009)-attribute. 
+[^11]: Using RDA attributes you could model an item-carrier relationship using the a [rdai:P40080](http://www.rdaregistry.info/Elements/i/#P40009) ([archived copy](https://web.archive.org/web/20231001114604/http://www.rdaregistry.info/Elements/i/#P40009))-attribute. 
 I really dislike like the possible clutter such an optional catalog entity could create though. 
 The same entity operating in two different ways and a hierarchy that sometimes has entities that do different things depending on how they are related to each other, increases the complexity of system integrations and data exchanges.
 
-[^12]: [FIAFcore](https://fiafcore.org)
+[^12]: [FIAFcore](https://fiafcore.org) ([archived copy](https://web.archive.org/web/20231128204802/https://fiafcore.org))
 
-[^13]: ["Axiell Collections chosen by National of Norway to manage Norways largest collection of audiovisual materials"](https://www.axiell.com/blog-post/axiell-collections-chosen-by-national-library-of-norway-to-manage-norways-largest-collection-of-audiovisual-materials/)
+[^13]: ["Axiell Collections chosen by National of Norway to manage Norways largest collection of audiovisual materials"](https://www.axiell.com/blog-post/axiell-collections-chosen-by-national-library-of-norway-to-manage-norways-largest-collection-of-audiovisual-materials/) ([archived copy](https://web.archive.org/web/20240225192014/https://www.axiell.com/blog-post/axiell-collections-chosen-by-national-library-of-norway-to-manage-norways-largest-collection-of-audiovisual-materials/))

@@ -16,7 +16,7 @@ aliases:
 
 Video backdrops for a club night at Lokal bar, Trondheim.
 Made using the LZX Vidiot, 3trinsRGB+1c, BPMC premium cable and an assortment of video mixers.
-[Youtube excerpts](https://www.youtube.com/watch?v=cQCtu8YcsdI "Excerpts of the visuals on youtube")
+[Youtube excerpts](https://www.youtube.com/watch?v=cQCtu8YcsdI "Excerpts of the visuals on youtube") ([archived](https://web.archive.org/web/20261208101439/https://www.youtube.com/watch?v=cQCtu8YcsdI))
 
 ---
 

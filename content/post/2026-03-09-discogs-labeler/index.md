@@ -23,9 +23,9 @@ I wanted to brush up on mixing vinyl, so I set out to find a second turntable ag
 
 ![My new player after service](platespiller.jpg "My new player after service")
 
-Pickups were another thing to read up on, I was pragmatic here and stuck to what I knew - Ortofon Concordes. MK II Clubs seemed like a nice choice, although I’m not entirely happy with their tracking at 3g. There are some other options. Perhaps Audio Technica XP5s or XP7s would have been a better choice? Those [Jico/Shure](https://www.jico-stylus.com/) pickups seems nice too or [Taruyas](https://taruyajapan.com/) or [100sounds](https://www.100sounds.net/en) or perhaps an unorthodox choice of a Nagaoka mp-110 for nice sound (I doubt it tracks well)?
+Pickups were another thing to read up on, I was pragmatic here and stuck to what I knew - Ortofon Concordes. MK II Clubs seemed like a nice choice, although I’m not entirely happy with their tracking at 3g. There are some other options. Perhaps Audio Technica XP5s or XP7s would have been a better choice? Those [Jico/Shure](https://www.jico-stylus.com/) ([archived](https://web.archive.org/web/20260303130956/https://www.jico-stylus.com/)) pickups seems nice too or [Taruyas](https://taruyajapan.com/) ([archived](https://web.archive.org/web/20260101225707/https://taruyajapan.com/)) or [100sounds](https://www.100sounds.net/en) ([archived](https://web.archive.org/web/20261208101221/https://www.100sounds.net/en)) or perhaps an unorthodox choice of a Nagaoka mp-110 for nice sound (I doubt it tracks well)?
 
-I also needed to find a mixer. This was luckily a more straightforward affair, although I obviously spent way too much time on this too. I picked up a used DJM-250MK2 and another [ART DJPREII](https://www.audiosciencereview.com/forum/index.php?threads/review-and-measurements-of-u-turn-pluto-and-art-djpre-ii-phono-preamps.3457/) preamp. It is an excellent preamp for the money, that sounds way better than the one built into the DJM-250. 
+I also needed to find a mixer. This was luckily a more straightforward affair, although I obviously spent way too much time on this too. I picked up a used DJM-250MK2 and another [ART DJPREII](https://www.audiosciencereview.com/forum/index.php?threads/review-and-measurements-of-u-turn-pluto-and-art-djpre-ii-phono-preamps.3457/) ([archived](https://web.archive.org/web/20260414024653/https://www.audiosciencereview.com/forum/index.php?threads/review-and-measurements-of-u-turn-pluto-and-art-djpre-ii-phono-preamps.3457/)) preamp. It is an excellent preamp for the money, that sounds way better than the one built into the DJM-250. 
 
 The DJM-250 feels cheap though, but it has a built in sound card that allows you to use rekordbox DVS without an extra soundcard. Neat! If I was buying a mixer today though, I would definitely have bought the Allen & Heath Xone 24C, as the soundcard is supposed to be class compliant.
 
@@ -46,7 +46,7 @@ With the physical setup (mostly) sorted, I also wanted to find some clean way of
 It was also a good opportunity to check whether the vibe coding agents had gotten any better since I last played with them. They had! As a side note, it's also become abundantly clear that the companies making these tools are spineless bootlickers. Back to the free tiers!
 
 ## Result: Discogs labeler
-Over a couple of late night sessions I had made a browser-based tool that lets you create printable labels based on the Avery 3448 template. It is fully vibe coded. I hope to add support for different labels, but the 3448 label sheets are the only label sheets [I could walk out and buy](https://www.clasohlson.com/no/Selvheftende-etiketter/p/32-2618) at a store in this godforsaken town. 
+Over a couple of late night sessions I had made a browser-based tool that lets you create printable labels based on the Avery 3448 template. It is fully vibe coded. I hope to add support for different labels, but the 3448 label sheets are the only label sheets [I could walk out and buy](https://www.clasohlson.com/no/Selvheftende-etiketter/p/32-2618) ([archived](https://web.archive.org/web/20260218005214/https://www.clasohlson.com/no/Selvheftende-etiketter/p/32-2618)) at a store in this godforsaken town. 
 
 Currently the app allows you to:
   - Import your (public) collection via Discogs username (API) or CSV export
@@ -59,7 +59,7 @@ Currently the app allows you to:
 
 I’m very happy with it and have started labelling my records. Now I have some space to jot down BPMs or other notes as I go along. If you already have that information in Discogs, you can print it out using the app!
 
-The application can be found [here](/discogs-labeler) and the source code can be found [here](https://github.com/torbjornbp/discogs-labeler)
+The application can be found [here](/discogs-labeler) and the source code can be found [here](https://github.com/torbjornbp/discogs-labeler) ([archived](https://web.archive.org/web/20261208101109/https://github.com/torbjornbp/discogs-labeler))
 
 Some notes: The CSV import gives you access to more fields, and is much faster. Using the username/API fetch method will take a long time to fetch due to API rate limiting. Tracklist fetching similarly can take a while, as it makes a call per release, and gets rate limited by the Discogs API.
 

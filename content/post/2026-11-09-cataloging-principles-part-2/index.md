@@ -19,7 +19,7 @@ On the one hand it allowed me to see how our data could be cleaned up, and on th
 
 In the end I reckoned it was a good idea to put something down in writing again. This time I want to look more closely at how we structure that metadata. What are we describing, which characteristics do we record, and how do we relate the descriptions to each other? These choices affect what we can find out about our collections. If we mix different descriptive questions together, or leave unclear what a record represents, we may struggle to answer questions even when the relevant information has been recorded.
 
-I’ve been working on the [FIAFcore ontology](https://github.com/FIAF/fiafcore) and the [FIAF Cataloguing Manual](https://github.com/FIAF/fiaf-cataloguing-manual). This work has forced me to think more closely about how we structure metadata, and made me want to spell out a few more cataloging principles.
+I’ve been working on the [FIAFcore ontology](https://github.com/FIAF/fiafcore) ([archived](https://web.archive.org/web/20240331075008/https://github.com/FIAF/fiafcore)) and the [FIAF Cataloguing Manual](https://github.com/FIAF/fiaf-cataloguing-manual) ([archived](https://web.archive.org/web/20260916174651/https://github.com/FIAF/fiaf-cataloguing-manual)). This work has forced me to think more closely about how we structure metadata, and made me want to spell out a few more cataloging principles.
 
 ## What is the metadata for?
 

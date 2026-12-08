@@ -12,7 +12,7 @@ tags:
 
 ## 2025 introduction
 
-Way back in 2014, I finally handed in my long-overdue master's thesis at the University of Amsterdam for the [Preservation and Presentation of the moving image program](https://www.uva.nl/shared-content/programmas/en/dual-masters/preservation-and-presentation-of-the-moving-image/preservation-presentation-of-the-moving-image.html).
+Way back in 2014, I finally handed in my long-overdue master's thesis at the University of Amsterdam for the [Preservation and Presentation of the moving image program](https://www.uva.nl/shared-content/programmas/en/dual-masters/preservation-and-presentation-of-the-moving-image/preservation-presentation-of-the-moving-image.html) ([archived](https://web.archive.org/web/20250427005034/https://www.uva.nl/shared-content/programmas/en/dual-masters/preservation-and-presentation-of-the-moving-image/preservation-presentation-of-the-moving-image.html)).
 The text was twice as long as it should be and was far more theoretical than I had initially planned for.
 However, I was pleased about the result in the end, and I think I still am.
 The text is about many things, but consumption and collection theory in the context of file sharing is the primary topic.
@@ -30,7 +30,7 @@ I've made a few minor changes in this 2025 version: I've lightly anonymized the 
 
 A final note: I recently learned that **dresden** passed away last year. He was one of the core users I extended thanks to in the original preface. He was a pillar to the *Tracker X* community (if you can be such a thing). I remember him as a generous, helpful, and all-round funny guy.
 I only ever knew him online, but I was really saddened to hear of his passing.
-A compilation of music by his band [Burning Love Jumpsuit](https://nyahhrecords.bandcamp.com/album/burning-love-jumpsuit-hell-bank-note-1993-1995) was recently released by Nyahh Records, and will be a nice companion soundtrack for the following text.
+A compilation of music by his band [Burning Love Jumpsuit](https://nyahhrecords.bandcamp.com/album/burning-love-jumpsuit-hell-bank-note-1993-1995) ([archived](https://web.archive.org/web/20250814032610/https://nyahhrecords.bandcamp.com/album/burning-love-jumpsuit-hell-bank-note-1993-1995)) was recently released by Nyahh Records, and will be a nice companion soundtrack for the following text.
 
 ---
 
@@ -127,7 +127,7 @@ This leads us to another peculiarity of collection – **its focus on acquisitio
 
 To illustrate, we can look to an odd example from the world of VHS collection. In 2009, after repeatedly coming across VHS copies of the film **Jerry Maguire** (Cameron Crowe, 1996), the found-footage group "**Everything Is Terrible**", set out to acquire as many copies of the film as possible (Chicago Tribune 2012). If their current hoard of over 6000 copies[^1] were in some way distinguishable from each other, their **Maguire Watch** initiative could be regarded as some sort of collection (Everything Is Terrible 2014). However, as their copies seem to be virtually identical, we can deem this to be an instance of what Belk calls mere acquisitiveness, "in which the items acquired are neither regarded as a set nor retained and possessed as such" (Belk 1995:67)
 
-[^1]: As of 2025-03-13 they have reached over 35649 copies! Go read up on it over [here](https://www.jerrymaguirepyramid.com/)
+[^1]: As of 2025-03-13 they have reached over 35649 copies! Go read up on it over [here](https://www.jerrymaguirepyramid.com/) ([archived copy](https://web.archive.org/web/20250316124455/https://www.jerrymaguirepyramid.com/))
 
 Baudrillard puts this very eloquently in his musings on the odd blend of singularity and seriality we find in collections, and states that collecting is "qualitative in its essence and quantitative in its practice" (Baudrillard 2005:94). Drawing from this, it is clear that a set – or a collection – is a series of unique objects **complimenting** each other.
 
@@ -469,7 +469,7 @@ We can easily see how these check-lists are **proposed sets**. What the curator 
 > Crucially, the VRA gave "nasty" collectors a "principle of organization" and a key criterion value for their collections. For not only did the existence of the video nasties list act as a "shopping guide" for collectors who wanted to obtain a full set of video nasties, but it also established the primacy and importance of obtaining 'original' prerecord versions of particular precertificate titles.[^4]
 > (Egan 2007:158)
 
-[^4]: There is a nice database of pre-cert tapes with scanned covers and so on on the [Pre Certification Video](https://www.pre-cert.co.uk/search.php) website.
+[^4]: There is a nice database of pre-cert tapes with scanned covers and so on on the [Pre Certification Video](https://www.pre-cert.co.uk/search.php) ([archived copy](https://web.archive.org/web/20250422191516/https://www.pre-cert.co.uk/search.php)) website.
 
 The mechanism of contextualization seen in the system of advertising and fashion, is also central to that of curation. The most obvious example where the Diderot effect comes into play, would be the movie reviewer comparing one movie to another, thus providing it with a context. A movie that is suggested as being similar to a collected movie, might end up being included in the collection. Again, as in the systems of advertising and fashion, the process is ultimately open-ended, as the collector will have to decode the curator's instruction. In the end, it is the collector that decides whether to accept the object as a collectible worthy of being granted entry to his collection.
 
@@ -1118,7 +1118,7 @@ The application of the theoretical framework has, moreover, given credence to th
 
 ### 9.2. Online resources
 
-- Chicago Tribune. "4,667 'Jerry Maguire' videos and counting." Last modified 07.12.2012. <http://articles.chicagotribune.com/2012-12-07/entertainment/ct-ae-1209-borrelli-20121207_1_jerry-maguire-vhs-copies-katie-rife>
+- Chicago Tribune. "4,667 'Jerry Maguire' videos and counting." Last modified 07.12.2012. <http://articles.chicagotribune.com/2012-12-07/entertainment/ct-ae-1209-borrelli-20121207_1_jerry-maguire-vhs-copies-katie-rife> ([archived copy](https://web.archive.org/web/20130918163818/http://articles.chicagotribune.com/2012-12-07/entertainment/ct-ae-1209-borrelli-20121207_1_jerry-maguire-vhs-copies-katie-rife))
 - Tracker X. "Customs & Excise  **READ BEFORE POSTING**." Last modified 04.11.2013. [http://Tracker X.net/forums.php?action=viewtopic&topicid=2683](http://Tracker X.net/forums.php?action=viewtopic&topicid=2683&page=p25391)
 - Tracker X. "Customs & Excise  [s] I Drink Your Blood (1970)."Last modified 18.08.2012. <http://[Tracker X domain]/forums.php?action=viewtopic&topicid=33738>
 - Tracker X. "Altar of Truth  Don't throw out your VHS tapes."Last modified 08.03.2013. <http://[Tracker X domain]/forums.php?action=viewtopic&topicid=35424>
@@ -1138,9 +1138,9 @@ The application of the theoretical framework has, moreover, given credence to th
 - Tracker X. "Super Friends Club  the VIP show-yer-horror-stash-athon." Last modified 30.04.2008. [http://Tracker X.net/forums.php?action=viewtopic&topicid=5389&](http://Tracker X.net/forums.php?action=viewtopic&topicid=5389&page=p52977)
 - Tracker X. Torrent overview / search page. Accessed 30.05.2014. <http://[Tracker X domain]/browse.php>
 - Tracker X. "Suspiria (HD Blu Ray + LaserDisc PCM + DTS) [Italy] [1977/BDRIP/x264]." Last modified 23.04.2014. <http://[Tracker X domain]/details.php?id=160786>
-- The Dark Side. Last accessed 20.05.2014 [http://www.thedarksidemagazine.com](http://www.thedarksidemagazine.com/)
-- Everything Is Terrible. "Maguire Watch!" Last accessed 09.06.2014. <http://www.everythingisterrible.blogspot.com/p/maguire-watch.html>
-- University of Cambridge. "Pirate utopias: a history of digital distribution." Last accessed 30.04.2013. <http://www.cam.ac.uk/research/features/pirate-utopias-a-history-of-digital-distribution#sthash.GwluYoZu.dpuf>
+- The Dark Side. Last accessed 20.05.2014 [http://www.thedarksidemagazine.com](http://www.thedarksidemagazine.com/) ([archived copy](https://web.archive.org/web/20140726080135/http://www.thedarksidemagazine.com/))
+- Everything Is Terrible. "Maguire Watch!" Last accessed 09.06.2014. <http://www.everythingisterrible.blogspot.com/p/maguire-watch.html> ([archived copy](https://web.archive.org/web/20140424063052/http://www.everythingisterrible.blogspot.com/p/maguire-watch.html))
+- University of Cambridge. "Pirate utopias: a history of digital distribution." Last accessed 30.04.2013. <http://www.cam.ac.uk/research/features/pirate-utopias-a-history-of-digital-distribution#sthash.GwluYoZu.dpuf> ([archived copy](https://web.archive.org/web/20130503002724/http://www.cam.ac.uk/research/features/pirate-utopias-a-history-of-digital-distribution#sthash.GwluYoZu.dpuf))
 
 ### 9.3. Filmography
 
