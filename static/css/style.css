@@ -584,70 +584,133 @@ thead, tfoot, tr:nth-child(even) { background: #eee; }
   }
 }
 
-/* Sidenotes */
-.sidenote:hover {
-  background-color: var(--hover-bg);
-}
-
-.sidenote:hover .sidenote-label { 
-  text-decoration: none; 
-  color: var(--hover-text);
-}
-
-.sidenote:hover .sidenote-content {
-  border-style: dashed;
-  border-color: var(--hover-bg);
-}
-
-.sidenote-label {
-  text-decoration: underline dashed var(--hover-bg);
-}
-
-.sidenote-checkbox {
-  display: none;
-}
-
-.sidenote-content {
+/* Sidenotes
+   static/js/sidenotes.js copies each Markdown footnote next to its reference
+   and sets its top/left, so notes line up with their reference in the right
+   margin and stack without overlapping. On narrow screens a note is hidden
+   until its reference is tapped (.is-open). */
+.sidenote {
   display: block;
   position: absolute;
   width: 240px;
   box-sizing: border-box;
-  margin-top: -1.5em;
   border: 1px solid var(--border-color);
   padding: 0.5rem;
+  background: var(--bg-color);
   font-size: .75rem;
+  line-height: 1.5;
+  font-weight: normal;
+  font-style: normal;
+  text-align: left;
+  hyphens: auto;
 }
 
-.sidenote-content.sidenote-right {
-  right: 0;
-  /* clear the folder panel and body frame (~34px) plus a 10px gap */
-  margin-right: -285px;
+.sidenote.is-active {
+  border-style: dashed;
+  border-color: var(--hover-bg);
 }
 
-.sidenote-content.sidenote-left {
-  left: 0;
-  margin-left: -285px;
+/* The ear: a small point on the edge facing the text, at the reference's
+   line. Two stacked triangles draw it: ::before is the border colour,
+   ::after the background, nudged 1px inward. */
+.sidenote::before,
+.sidenote::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  border: 7px solid transparent;
+  right: 100%;
+  border-right-color: var(--border-color);
+}
+
+.sidenote::after {
+  top: 5px;
+  border-width: 6px;
+  border-right-color: var(--bg-color);
+}
+
+.sidenote.is-active::before {
+  border-right-color: var(--hover-bg);
+}
+
+.sidenote.sidenote-left::before,
+.sidenote.sidenote-left::after {
+  right: auto;
+  left: 100%;
+  border-right-color: transparent;
+  border-left-color: var(--border-color);
+}
+
+.sidenote.sidenote-left::after {
+  border-left-color: var(--bg-color);
+}
+
+.sidenote.sidenote-left.is-active::before {
+  border-left-color: var(--hover-bg);
+}
+
+.sidenote-number {
+  float: left;
+  margin-right: 0.5em;
+  color: var(--accent-color);
+  font-family: "Iosevka Term Web", "Courier New", monospace;
+}
+
+.sidenote-number::after {
+  content: ".";
+}
+
+.sidenote-body p,
+.sidenote-body figure {
+  margin: 0 0 0.5em;
+}
+
+.sidenote-body blockquote {
+  margin: 0.5em 0;
+  padding: 0.25em 0.6em;
+  border-left-width: 2px;
+}
+
+.sidenote-body > :last-child {
+  margin-bottom: 0;
+}
+
+.sidenote-body img {
+  display: block;
+  max-width: 100%;
+  margin: 0.25em 0;
+}
+
+.sidenote-body figure figcaption {
+  padding: 0.25em 0 0;
+}
+
+.footnote-ref.is-active {
+  background-color: var(--hover-bg);
+  color: var(--hover-text);
+}
+
+@media screen and (min-width: 1401px) {
+  .sidenotes-ready .footnotes-all-sidenoted {
+    display: none;
+  }
 }
 
 @media screen and (max-width: 1400px) {
-  .sidenote-content {
+  .sidenote {
     position: static;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin: 10px 0;
     width: 100%;
     display: none;
   }
 
-  .sidenote-checkbox:checked ~ .sidenote-content {
+  .sidenote.is-open {
     display: block;
   }
 
-  .sidenote-content.sidenote-right {
-    margin-right: 0px;
-  }
-  
-  .sidenote-content.sidenote-left {
-    margin-left: 0px;
+  .sidenote::before,
+  .sidenote::after {
+    content: none;
   }
 }
 

@@ -19,6 +19,9 @@
     <main>
     {{ .Content }}
     </main>
+    {{ if strings.Contains .Content "footnote-ref" }}
+    <script src="{{ "js/sidenotes.js" | relURL }}" defer></script>
+    {{ end }}
   </div>
 </div>
 {{ partial "footer.html" . }}
